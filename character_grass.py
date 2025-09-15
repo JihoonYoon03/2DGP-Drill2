@@ -8,7 +8,7 @@ character = load_image('character.png')
 
 x = 400
 y = 90
-count = 5
+count = 0
 radius = math.radians(-90)
 while (True):
     clear_canvas_now()
